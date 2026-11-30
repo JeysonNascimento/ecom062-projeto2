@@ -1,0 +1,9 @@
+solucao,q1_graus,q2_graus,q3_graus,q4_graus,q5_graus,q6_graus,epos_mm_sim,erot_graus_sim,atravessa_chao
+ombro_esq/punho_cima/cotovelo_cima,22.92,-37.45,33.41,92.37,80.21,-162.81,3.33e-13,2.96e-06,0
+ombro_esq/punho_cima/cotovelo_baixo,22.92,-5.44,-33.41,127.17,80.21,-162.81,5.55e-13,2.96e-06,0
+ombro_esq/punho_baixo/cotovelo_cima,22.92,-68.75,85.94,-108.86,-80.21,17.19,3.60e-13,2.09e-06,0
+ombro_esq/punho_baixo/cotovelo_baixo,22.92,12.88,-85.94,-18.61,-80.21,17.19,2.54e-13,2.09e-06,0
+ombro_dir/punho_cima/cotovelo_cima,-133.01,166.27,86.51,-157.23,98.25,41.52,2.54e-13,2.70e-06,0
+ombro_dir/punho_cima/cotovelo_baixo,-133.01,-111.58,-86.51,-66.37,98.25,41.52,2.08e-13,2.41e-06,0
+ombro_dir/punho_baixo/cotovelo_cima,-133.01,-173.60,32.37,56.77,-98.25,-138.48,3.14e-13,2.09e-06,0
+ombro_dir/punho_baixo/cotovelo_baixo,-133.01,-142.57,-32.37,90.48,-98.25,-138.48,3.51e-13,2.41e-06,0

@@ -1,0 +1,3 @@
+metodo,N,sucesso_%,erro_pos_max_mm,erro_rot_max_graus,iter_media,iter_media_sucessos
+analitica,500,100.0,1.22e-11,1.71e-06,-,-
+numerica,500,97.4,9.98e-08,1.71e-06,86.7,59.7
