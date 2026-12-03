@@ -99,7 +99,7 @@ $$\det J = a_2 a_3 \,\sin q_3 \,\sin q_5 \,\big(a_2\cos q_2 + a_3\cos(q_2+q_3) +
 | família | condição | tipo | o que "some" (u_min, `parteC_singularidades.png`) |
 |---|---|---|---|
 | cotovelo | sin q3 = 0 | **fronteira** (braço esticado ou dobrado) | velocidade radial: a ferramenta não se afasta mais da base |
-| punho | sin q5 = 0 | **interna** | eixos 4 e 6 colineares: perde-se uma rotação da ferramenta |
+| punho | sin q5 = 0 | **interna** | eixo 6 paralelo aos eixos 2, 3 e 4 (eixos 4 e 6 paralelos, a d5 = 0,1 m): perde-se uma rotação da ferramenta |
 | ombro | a2c2 + a3c23 + d5s234 = 0 | **interna** | punho no plano dos eixos 1 e 2: perde-se um movimento lateral |
 
 **Mapa de w** (`parteC_mapa_w.png`): planos (q2, q3) e (q3, q5), com as curvas dos três fatores sobrepostas. As regiões escuras coincidem com elas.
