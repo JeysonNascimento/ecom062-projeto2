@@ -1,4 +1,4 @@
 familia,tipo,q1_graus,q2_graus,q3_graus,q4_graus,q5_graus,q6_graus,sigma_min,u_vx,u_vy,u_vz,u_wx,u_wy,u_wz,interpretacao
 cotovelo (q3 = 0),fronteira,17.1887,-34.3775,0.0000,-57.2958,-80.2141,17.1887,9.04e-17,-0.736,-0.362,0.555,0.061,-0.122,0.023,braço esticado: alcance máximo; a ferramenta não consegue se afastar mais da base
-punho (q5 = 0),interna,17.1887,-68.7549,85.9437,-108.8620,0.0000,17.1887,3.07e-17,-0.250,0.809,-0.000,0.015,0.005,0.532,eixos 4 e 6 colineares: uma rotação da ferramenta deixa de ser possível
+punho (q5 = 0),interna,17.1887,-68.7549,85.9437,-108.8620,0.0000,17.1887,3.07e-17,-0.250,0.809,-0.000,0.015,0.005,0.532,"eixo 6 paralelo aos eixos 2, 3 e 4: uma rotação da ferramenta deixa de ser possível"
 ombro (a2c2 + a3c23 + d5 s234 = 0),interna,17.1887,-108.8620,39.3802,69.4818,-68.7549,17.1887,4.64e-17,-0.294,0.951,0.000,0.000,0.000,-0.093,ponto do punho sobre o plano dos eixos 1 e 2: um movimento lateral do punho some

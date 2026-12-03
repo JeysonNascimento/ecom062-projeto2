@@ -64,7 +64,7 @@ SINGULARES = {
     "cotovelo (q3 = 0)": (np.array([0.3, -0.6, 0.0, -1.0, -1.4, 0.3]), "fronteira",
                           "braço esticado: alcance máximo; a ferramenta não consegue se afastar mais da base"),
     "punho (q5 = 0)": (np.array([0.3, -1.2, 1.5, -1.9, 0.0, 0.3]), "interna",
-                       "eixos 4 e 6 colineares: uma rotação da ferramenta deixa de ser possível"),
+                       "eixo 6 paralelo aos eixos 2, 3 e 4: uma rotação da ferramenta deixa de ser possível"),
     "ombro (a2c2 + a3c23 + d5 s234 = 0)": (config_ombro(), "interna",
                                             "ponto do punho sobre o plano dos eixos 1 e 2: "
                                             "um movimento lateral do punho some"),

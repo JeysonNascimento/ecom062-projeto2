@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 figuras/log_*.txt
+# vídeo de apresentação e roteiro de narração (entregues por link, fora do repositório)
+/apresentacao_robotica.mp4
+/roteiro-video.md
+figuras/abertura.mp4
+figuras/apresentacao.mp4
+figuras/parteB_8_solucoes.mp4
